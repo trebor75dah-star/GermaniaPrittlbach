@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:11:58.396986+00:00",
+  "updated_at": "2026-12-08T21:28:56.274669+00:00",
   "teams": [
     {
       "name": "Luftgewehr 1",
@@ -7,7 +7,7 @@
       "source_reachable": true,
       "results": null,
       "standing": null,
-      "updated_at": "2026-12-08T09:11:58.396986+00:00"
+      "updated_at": "2026-12-08T21:28:56.274669+00:00"
     },
     {
       "name": "Luftgewehr 2",
@@ -15,7 +15,7 @@
       "source_reachable": true,
       "results": null,
       "standing": null,
-      "updated_at": "2026-12-08T09:11:58.396986+00:00"
+      "updated_at": "2026-12-08T21:28:56.274669+00:00"
     },
     {
       "name": "Luftgewehr 3",
@@ -23,7 +23,7 @@
       "source_reachable": true,
       "results": null,
       "standing": null,
-      "updated_at": "2026-12-08T09:11:58.396986+00:00"
+      "updated_at": "2026-12-08T21:28:56.274669+00:00"
     },
     {
       "name": "Luftgewehr 4",
@@ -31,15 +31,15 @@
       "source_reachable": true,
       "results": null,
       "standing": null,
-      "updated_at": "2026-12-08T09:11:58.396986+00:00"
+      "updated_at": "2026-12-08T21:28:56.274669+00:00"
     },
     {
       "name": "Luftgewehr 5",
       "url": "https://www.rwk-onlinemelder.de/online/listen/407?sel_group_id=72&sel_discipline_id=1&sel_class_id=32&sel_list_type=competitionSchedule&sel_turn_date=&showCombined=0",
-      "source_reachable": true,
+      "source_reachable": false,
       "results": null,
       "standing": null,
-      "updated_at": "2026-12-08T09:11:58.396986+00:00"
+      "updated_at": "2026-12-08T21:28:56.274669+00:00"
     },
     {
       "name": "Luftpistole 1",
@@ -47,7 +47,7 @@
       "source_reachable": true,
       "results": null,
       "standing": null,
-      "updated_at": "2026-12-08T09:11:58.396986+00:00"
+      "updated_at": "2026-12-08T21:28:56.274669+00:00"
     },
     {
       "name": "Luftpistole 2",
@@ -55,7 +55,7 @@
       "source_reachable": true,
       "results": null,
       "standing": null,
-      "updated_at": "2026-12-08T09:11:58.396986+00:00"
+      "updated_at": "2026-12-08T21:28:56.274669+00:00"
     }
   ],
   "note": "No structured match scores until a licensed/validated provider adapter is available."
